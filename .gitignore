@@ -1,3 +1,4 @@
 Assets/
 *.png
 __pycache__/
+!docs/*.png

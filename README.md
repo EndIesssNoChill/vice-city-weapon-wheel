@@ -1,5 +1,7 @@
 # Vice City Weapon Wheel
 
+![Weapon wheel in game](docs/showcase.png)
+
 A GTA 5-style weapon wheel for **GTA Vice City on PS2** (NTSC v4.00, SLUS-20552) running in a libretro pcsx2 frontend. It's built for the Davy Jones frontend.
 
 - **Hold LB (L1)** on foot to open the wheel. The game drops to 30% speed while it's open.
